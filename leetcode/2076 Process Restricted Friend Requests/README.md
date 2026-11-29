@@ -82,8 +82,10 @@ Request 3: Person 3 and person 4 cannot be friends since person 0 and person 1 w
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `N/A` | - |
-| **Memory** | `N/A` | - |
+| **Runtime** | `44
+ms` | - |
+| **Memory** | `46.54
+MB` | - |
 
 ---
 
