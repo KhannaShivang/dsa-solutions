@@ -2,5 +2,5 @@
 DSA Solutions - Automatically synced from LeetCode by AlgoBridge
 
 
-Total Solutions: 5
-<!-- TOTAL_SOLUTIONS: 5 -->
+Total Solutions: 6
+<!-- TOTAL_SOLUTIONS: 6 -->
