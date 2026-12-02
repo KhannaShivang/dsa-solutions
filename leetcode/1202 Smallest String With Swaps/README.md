@@ -66,8 +66,10 @@ Swap s[0] and s[1], s = "abc"
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `N/A` | - |
-| **Memory** | `N/A` | - |
+| **Runtime** | `24
+ms` | - |
+| **Memory** | `86.54
+MB` | - |
 
 ---
 
