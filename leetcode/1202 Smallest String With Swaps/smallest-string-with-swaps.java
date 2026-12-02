@@ -2,53 +2,28 @@
  * Problem: 1202. Smallest String With Swaps
  * Difficulty: Medium
  * Language: Java
- * Runtime: N/A
- * Memory: N/A
+ * Runtime: 24
+ms
+ * Memory: 86.54
+MB
  * LeetCode: https://leetcode.com/problems/smallest-string-with-swaps/
  */
 
-class Solution {
-    private int find(int u,int[]parent){
-        if(parent[u]==u)return parent[u];
-        return parent[u]=find(parent[u],parent);
-    }
-    private void union(int u,int v,int[]parent){
-        int pu=find(u,parent);
-        int pv=find(v,parent);
-        if(pu!=pv){
-            parent[pu]=pv;
-        }
-    }
-    public String smallestStringWithSwaps(String s, List<List<Integer>> pairs) {
-        int n=s.length();
-        int[]parent=new int[n];
-        for(int i=0;i<n;i++){
-            parent[i]=i;
-        }
-        for(List<Integer>pair:pairs){
-            int u=pair.get(0);
-            int v=pair.get(1);
-            union(u,v,parent);
-        }
-        HashMap<Integer,List<Integer>>map=new HashMap<>();
-        for(int i=0;i<n;i++){
-            int pu=find(i,parent);
-            map.putIfAbsent(pu,new ArrayList<>());
-            map.get(pu).add(i);
-        }
-        char[]str=new char[n];
-        for(List<Integer>list:map.values()){
-            int[]freq=new int[26];
-            for(int i:list){
-                freq[s.charAt(i)-'a']++;
-            }
-            int idx=0;
-            for(int i=0;i<26;i++){
-                for(int j=0;j<freq[i];j++){
-                    str[list.get(idx++)]=(char)(i+'a');
-                }
-            }
-        }
-        return new String(str);
-    }
-}
+"udyyek"
+[[3,3],[3,0],[5,1],[3,1],[3,4],[3,5]]
+"qdwyt"
+[[2,3],[3,2],[0,1],[4,0],[3,2]]
+"dcab"
+[]
+"pwqlmqm"
+[[5,3],[3,0],[5,1],[1,1],[1,5],[3,0],[0,2]]
+"fqtvkfkt"
+[[2,4],[5,7],[1,0],[0,0],[4,7],[0,3],[4,1],[1,3]]
+"otilzqqoj"
+[[2,3],[7,3],[3,8],[1,7],[1,0],[0,4],[0,6],[3,4],[2,5]]
+"zbxxxdgmbz"
+[[1,0],[7,1],[9,1],[3,0],[7,1],[0,4],[6,5],[2,6],[6,4],[6,0]]
+"vbjjxgdfnru"
+[[8,6],[3,4],[5,2],[5,5],[3,5],[7,10],[6,0],[10,0],[7,1],[4,8],[6,2]]
+"tklkxyizmlqf"
+[[2,10],[3,5],[8,11],[1,2],[10,6],[4,1],[1,10],[5,8],[8,3],[10,4],[7,3],[10,11]]
