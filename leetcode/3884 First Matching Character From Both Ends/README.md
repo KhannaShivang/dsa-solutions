@@ -66,7 +66,7 @@ Therefore, no valid index exists, so the answer is -1.
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `N/A` | - |
+| **Runtime** | `1ms` | - |
 | **Memory** | `N/A` | - |
 
 ---
