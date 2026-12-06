@@ -63,8 +63,10 @@ Explanation: In the above diagram, S denotes the student, while E denotes the ex
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `N/A` | - |
-| **Memory** | `N/A` | - |
+| **Runtime** | `2
+ms` | - |
+| **Memory** | `55.69
+MB` | - |
 
 ---
 
