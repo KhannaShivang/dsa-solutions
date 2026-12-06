@@ -2,23 +2,25 @@
  * Problem: 2545. Sort the Students by Their Kth Score
  * Difficulty: Medium
  * Language: Java
- * Runtime: N/A
- * Memory: N/A
+ * Runtime: 2
+ms
+ * Memory: 55.69
+MB
  * LeetCode: https://leetcode.com/problems/sort-the-students-by-their-kth-score/
  */
 
-class Solution {
-    public int[][] sortTheStudents(int[][] score, int k) {
-        PriorityQueue<int[]>pq=new PriorityQueue<>((a,b)->b[k]-a[k]);
-        for(int[]row:score){
-            pq.offer(row);
-        }
-        int n=score.length;
-        int[][]res=new int[n][];
-        int idx=0;
-        while(!pq.isEmpty()){
-            res[idx++]=pq.poll();
-        }
-        return res;
-    }
-}
+1class Solution {
+2    public int[][] sortTheStudents(int[][] score, int k) {
+3        PriorityQueue<int[]>pq=new PriorityQueue<>((a,b)->b[k]-a[k]);
+4        for(int[]row:score){
+5            pq.offer(row);
+6        }
+7        int n=score.length;
+8        int[][]res=new int[n][];
+9        int idx=0;
+10        while(!pq.isEmpty()){
+11            res[idx++]=pq.poll();
+12        }
+13        return res;
+14    }
+15}
