@@ -7,9 +7,18 @@
  * LeetCode: https://leetcode.com/problems/sort-the-students-by-their-kth-score/
  */
 
-1class Solution {
-2    public int[][] sortTheStudents(int[][] score, int k) {
-3        Arrays.sort(score,(a,b)->b[k]-a[k]);
-4        return score;
-5    }
-6}
+class Solution {
+    public int[][] sortTheStudents(int[][] score, int k) {
+        PriorityQueue<int[]>pq=new PriorityQueue<>((a,b)->b[k]-a[k]);
+        for(int[]row:score){
+            pq.offer(row);
+        }
+        int n=score.length;
+        int[][]res=new int[n][];
+        int idx=0;
+        while(!pq.isEmpty()){
+            res[idx++]=pq.poll();
+        }
+        return res;
+    }
+}
