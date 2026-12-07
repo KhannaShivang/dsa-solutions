@@ -66,8 +66,10 @@ Explanation: If we place a food bucket at every empty index as shown, the hamste
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `N/A` | - |
-| **Memory** | `N/A` | - |
+| **Runtime** | `5
+ms` | - |
+| **Memory** | `45.49
+MB` | - |
 
 ---
 
