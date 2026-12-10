@@ -71,7 +71,7 @@ We return the array [2,1].
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `0 ms` | - |
+| **Runtime** | `11ms` | - |
 | **Memory** | `N/A` | - |
 
 ---
