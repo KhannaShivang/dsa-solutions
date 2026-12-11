@@ -56,9 +56,9 @@ Return `true` if it is possible to make `s` a subsequence of `t`; otherwise, ret
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `10
+| **Runtime** | `11
 ms` | - |
-| **Memory** | `49.19
+| **Memory** | `48.98
 MB` | - |
 
 ---
