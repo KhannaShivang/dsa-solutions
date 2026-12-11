@@ -2,9 +2,9 @@
  * Problem: 3983. Subsequence After One Replacement
  * Difficulty: Medium
  * Language: Java
- * Runtime: 10
+ * Runtime: 11
 ms
- * Memory: 49.19
+ * Memory: 48.98
 MB
  * LeetCode: https://leetcode.com/problems/subsequence-after-one-replacement/
  */
