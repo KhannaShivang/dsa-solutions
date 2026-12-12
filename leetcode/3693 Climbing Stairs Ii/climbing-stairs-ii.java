@@ -2,9 +2,9 @@
  * Problem: 3693. Climbing Stairs II
  * Difficulty: Medium
  * Language: Java
- * Runtime: 72
+ * Runtime: 73
 ms
- * Memory: 145.35
+ * Memory: 145.32
 MB
  * LeetCode: https://leetcode.com/problems/climbing-stairs-ii/
  */
