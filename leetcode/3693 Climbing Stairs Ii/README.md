@@ -113,9 +113,9 @@ The optimal path is `0 &rarr; 3` with total cost = `costs[3] + (3 - 0)^2 = 3 + 9
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `72
+| **Runtime** | `73
 ms` | - |
-| **Memory** | `145.35
+| **Memory** | `145.32
 MB` | - |
 
 ---
