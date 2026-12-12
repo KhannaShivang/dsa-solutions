@@ -69,8 +69,9 @@ There is no way to replace an element with another integer and not have a 0 in t
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `N/A` | - |
-| **Memory** | `N/A` | - |
+| **Runtime** | `0 ms` | - |
+| **Memory** | `97.02
+MB` | - |
 
 ---
 
