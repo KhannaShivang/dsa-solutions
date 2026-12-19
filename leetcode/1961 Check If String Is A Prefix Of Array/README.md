@@ -52,8 +52,10 @@ It is impossible to make s using a prefix of arr.
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `N/A` | - |
-| **Memory** | `N/A` | - |
+| **Runtime** | `1
+ms` | - |
+| **Memory** | `42.94
+MB` | - |
 
 ---
 
