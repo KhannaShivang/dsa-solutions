@@ -90,10 +90,8 @@ Explanation: It is impossible.
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `157
-ms` | - |
-| **Memory** | `282.90
-MB` | - |
+| **Runtime** | `N/A` | - |
+| **Memory** | `N/A` | - |
 
 ---
 
