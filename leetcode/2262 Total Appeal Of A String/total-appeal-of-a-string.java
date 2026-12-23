@@ -11,14 +11,13 @@ class Solution {
     public long appealSum(String s) {
        int n=s.length();
        int lastIdx[]=new int[26];
-       Arrays.fill(lastIdx,-1);
        long totalAppealScore=0;
        long currAppealScore=0;
        for(int i=0;i<n;i++){
         int currChar=s.charAt(i)-'a';
-        currAppealScore=currAppealScore+i-lastIdx[currChar];
+        currAppealScore=currAppealScore+i-lastIdx[currChar]+1;
         totalAppealScore+=currAppealScore;
-        lastIdx[currChar]=i;
+        lastIdx[currChar]=i+1;
        }
        return totalAppealScore;
     }
