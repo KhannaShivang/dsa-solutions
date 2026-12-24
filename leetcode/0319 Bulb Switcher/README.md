@@ -56,10 +56,8 @@ Output: 1
 | Metric | Result | Percentile |
 | :--- | :--- | :--- |
 | **Language** | `Java` | - |
-| **Runtime** | `0
-ms` | - |
-| **Memory** | `41.63
-MB` | - |
+| **Runtime** | `N/A` | - |
+| **Memory** | `N/A` | - |
 
 ---
 
